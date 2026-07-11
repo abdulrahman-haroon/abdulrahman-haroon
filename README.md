@@ -96,7 +96,7 @@ fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 |---------|-------------|
 | [**Budget Tracker**](https://budget.wayintech.io/) | A personal finance app to track income, expenses & budgets with visual insights |
 | [**StockLens**](https://stocklens.wayintech.io/) | Stock market monitoring tool with real-time data and portfolio tracking |
-| [**Hanta**](https://hanta.wayintech.io/) | A productivity/task management app designed for simplicity and speed |
+| [**Hanta**](https://hanta.wayintech.io/) | An informational site about the Hanta virus — awareness, symptoms & prevention |
 
 ---
 
