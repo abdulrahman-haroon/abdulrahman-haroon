@@ -122,18 +122,7 @@ fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 
 ---
 
-## 📈 Activity Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=abdulrahman-haroon&theme=tokyo-night&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulrahman-haroon&theme=minimal&hide_border=true" alt="Activity Graph" />
-  </picture>
-</div>
-
----
-
-## 📜 Certifications
+##  Certifications
 
 - 🔵 **Microsoft Azure Fundamentals (AZ-900)** — In Progress
 - 🟢 **Hack The Box** — Bruno Machine Completion Certificate (Penetration Testing Lab)
