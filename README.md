@@ -10,7 +10,7 @@
   <img src="https://komarev.com/ghpvc/?username=abdulrahman-haroon&style=for-the-badge&color=6C63FF" alt="Profile Views" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=4%2B+Years+Building+Scalable+Applications;Contributed+to+%241.1M+Revenue+Platform;Full-Stack+%7C+Cloud+%7C+Microservices;Passionate+About+Secure+Software+Development" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=4%2B+Years+Building+Secure+Scalable+Platforms;Full-Stack+%7C+Cloud+%7C+Microservices;Payment+Integrations+%7C+Identity+Verification;MSc+Cyber+Security+%7C+Gold+Medalist" alt="Typing SVG" />
 
 </div>
 
@@ -28,11 +28,12 @@ current_focus: Secure Software Development & Application Security
 fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 ```
 
-- 🔭 **4+ years** of professional experience building **scalable web & mobile applications**
-- 🚀 Led development of **Umraat.com** — helped generate **$1.1M revenue** in 5 months
-- 🏗️ Architected platforms handling **50,000+ daily requests** and **50+ concurrent bids**
-- 🔐 Currently deepening expertise in **Cyber Security**, Penetration Testing & Secure Programming
+- 🔭 **4+ years** building **secure, high-scale platforms** across payment integrations, identity verification & enterprise network access
+- 🚀 Led end-to-end development of **umraat.com**, **bedbank.sa**, **soomy.sa** & real estate platforms
+- 🏗️ Architected platforms handling **1,000+ daily requests** and **10+ concurrent bids**
+- 🔐 Pursuing **MSc Cyber Security** — deepening expertise in secure software development & application security
 - 🏆 **IEEE Competition Winner** — 1st in Programming, 2nd in Mobile App Development
+- 📱 Published **Flutter mobile apps** to Google Play & App Store using Clean Architecture & BLOC pattern
 
 ---
 
@@ -62,11 +63,16 @@ fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-### Security & Monitoring
+### Security, Monitoring & Integrations
 ![CyberArk](https://img.shields.io/badge/CyberArk-00B4E6?style=for-the-badge&logoColor=white)
 ![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white)
 ![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Pendo](https://img.shields.io/badge/Pendo-394EFF?style=for-the-badge&logoColor=white)
+![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white)
+![LaunchDarkly](https://img.shields.io/badge/LaunchDarkly-242436?style=for-the-badge&logo=launchdarkly&logoColor=white)
+![PayFort](https://img.shields.io/badge/PayFort-00457C?style=for-the-badge&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
 </div>
 
@@ -76,11 +82,11 @@ fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 
 | Period | Company | Role | Highlights |
 |--------|---------|------|------------|
-| **2022 – 2026** | **Golden Time Travel & Tourism** 🇸🇦 | Application Programmer | Led **umraat.com** ($1.1M rev), **bedbank.sa**, **soomy.sa** auction platform, Flutter mobile apps |
-| **2022 – 2026** | **Uniti Solutions** 🇺🇸 | Software Developer | SD-WAN portals, microservices, 30% faster data retrieval, 99.9% uptime |
-| **2023 – 2024** | **Alpha Next ITech** 🇸🇦 | Lead Developer | ERP systems for 2,000+ employees, resolved 50+ critical bugs |
-| **2019 – 2022** | **Nayel Solutions** 🇵🇰 | Software Engineer | University platform (15K+ students), OTA microservice migration |
-| **2021 – 2022** | **Lycore** 🇸🇦 | Software Engineer | CMS on AWS, Auth system for 100K+ accounts |
+| **2022 – 2026** | **Golden Time Travel & Tourism** 🇸🇦 | Application Programmer | Led **umraat.com**, **bedbank.sa** (B2B with AI Agent), **soomy.sa** auction platform, Flutter mobile apps, secure payment gateways (PayFort, MyFatoorah, Sadad) |
+| **2022 – 2026** | **Uniti Solutions** 🇺🇸 | Software Developer | SD-WAN portals, microservices, 30% faster data retrieval, CATO & Power BI integration, CyberArk secrets management |
+| **2023 – 2024** | **Alpha Next ITech** 🇸🇦 | Lead Developer | ERP Finance & HR modules for 500+ employees, resolved 50+ critical bugs, role-based access controls for 2,000+ accounts |
+| **2019 – 2022** | **Nayel Solutions** 🇵🇰 | Software Engineer | University platform (15K+ students, 25% engagement boost), OTA microservice migration (40% latency reduction) |
+| **2021 – 2022** | **Lycore** 🇸🇦 | Software Engineer | CMS on AWS (35% faster content delivery), Authentication & Access Rights system |
 
 ---
 
@@ -121,5 +127,6 @@ fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 
 - 🔵 **Microsoft Azure Fundamentals (AZ-900)** — In Progress
 - 🟢 **Hack The Box** — Bruno Machine Completion Certificate (Penetration Testing Lab)
+- 🟣 **Anthropic Claude 101, Claude Platform 101 & Claude Code 101** — AI-assisted Software Development
 
 
