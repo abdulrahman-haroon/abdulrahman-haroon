@@ -72,7 +72,22 @@ fun_fact: Built a bug tracker using NLP that reduced bug duplication by 98%
 ![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white)
 ![LaunchDarkly](https://img.shields.io/badge/LaunchDarkly-242436?style=for-the-badge&logo=launchdarkly&logoColor=white)
 ![PayFort](https://img.shields.io/badge/PayFort-00457C?style=for-the-badge&logoColor=white)
+![MyFatoorah](https://img.shields.io/badge/MyFatoorah-00B67A?style=for-the-badge&logoColor=white)
+![Sadad](https://img.shields.io/badge/Sadad-1A1A2E?style=for-the-badge&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Hubble](https://img.shields.io/badge/Hubble-4A154B?style=for-the-badge&logoColor=white)
+![CATO](https://img.shields.io/badge/CATO_Networks-6C3EC1?style=for-the-badge&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Nafath](https://img.shields.io/badge/Nafath-00884B?style=for-the-badge&logoColor=white)
+![REGA](https://img.shields.io/badge/REGA-2E8B57?style=for-the-badge&logoColor=white)
+![IolX](https://img.shields.io/badge/IolX-FF6B00?style=for-the-badge&logoColor=white)
+![WalaOne](https://img.shields.io/badge/WalaOne-6C63FF?style=for-the-badge&logoColor=white)
+![Agoda](https://img.shields.io/badge/Agoda-5392F9?style=for-the-badge&logo=agoda&logoColor=white)
+![HotelBeds](https://img.shields.io/badge/HotelBeds-FF385C?style=for-the-badge&logoColor=white)
+![TBO](https://img.shields.io/badge/TBO-003580?style=for-the-badge&logoColor=white)
+![OHIP](https://img.shields.io/badge/OHIP-C8102E?style=for-the-badge&logoColor=white)
+![GPT Agent](https://img.shields.io/badge/GPT_Agent-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Maqam GDS](https://img.shields.io/badge/Maqam_GDS-1B3A5C?style=for-the-badge&logoColor=white)
 
 </div>
 
