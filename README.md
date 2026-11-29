@@ -1,4 +1,4 @@
-<h3 align="center">Software Engineer III · Security Analyst · Application Security</h3>
+<h3 align="center">Software Engineer III · Security Analyst · Application Security · BSc Gold Medalist 🥇</h3>
 
 <p align="center">
   <a href="https://abdulrahmanharoon.com/"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
