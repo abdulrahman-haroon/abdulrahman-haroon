@@ -7,11 +7,11 @@
   <a href="mailto:abdulrahman.haroonr@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I'm a software engineer in **Dublin 🇮🇪** who spent 4+ years building payment, identity and network platforms in .NET, and now works on the other side too: finding and fixing the ways those systems break. I like software that is fast, calm to use, and hard to attack.
+I'm a software engineer with 4+ years building payment, identity and network platforms in .NET, and now I work on the other side too: finding and fixing the ways those systems break. Currently based in **Dublin 🇮🇪**. I like software that is fast, calm to use, and hard to attack.
 
 ### 🔭 What I'm doing now
 
-- 🛡️ **Security Analyst** at **IT Green Solutions**: security monitoring, vulnerability assessments, alert triage & log analysis, firewall and access-control reviews, hardening and remediation reports
+- 🛡️ **Security Analyst** at **IT Green Solutions** 🇮🇪: security monitoring, vulnerability assessments, alert triage & log analysis, firewall and access-control reviews, hardening and remediation reports
 - 🧑‍💻 **Software Engineer III** at **Uniti Group** 🇺🇸: SD-WAN, UConnect & Partner Portal products on .NET Core, Angular, Azure, Snowflake, Druid and GraphQL; CATO SASE/SSE integration, microservices, and monitoring with Dynatrace, Kibana, CyberArk & more
 - ✈️ **Application Programmer** at **Golden Time Travel & Tourism** 🇸🇦: [umraat.com](https://umraat.com), [bedbank.sa](https://bedbank.sa) (B2B travel with an AI agent), [soomy.sa](https://soomy.sa) (live property auctions) and a real-estate platform with Nafath & REGA; Flutter apps, payment gateways and more
 - 🚀 Building **[WayInTech](https://wayintech.io/)**, a two-person studio making *calm software for your people, your money and your markets*
