@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Code editor animation: an endpoint without authorization gets warning DSA001, and a one-click fix adds RequireAuthorization.">
+  <style>
+    text{font-family:Consolas,'SF Mono',Menlo,'Liberation Mono',monospace;font-size:24px;white-space:pre;fill:#d4d4d4}
+    .ui{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;font-size:21px}
+    .n{fill:#6e7681}.k{fill:#569cd6}.s{fill:#ce9178}.m{fill:#dcdcaa}.v{fill:#9cdcfe}
+    .warn{animation:warn 9s infinite}.semi{animation:semi 9s infinite}.done{opacity:0;animation:done 9s infinite}
+    @keyframes warn{0%,8%{opacity:0}12%,55%{opacity:1}58%,100%{opacity:0}}
+    @keyframes semi{0%,57%{opacity:1}58%,97%{opacity:0}100%{opacity:1}}
+    @keyframes done{0%,57%{opacity:0}61%,97%{opacity:1}100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.warn,.semi,.done{animation:none}}
+  </style>
+  <rect width="640" height="360" fill="#1e1e1e"/><rect width="640" height="44" fill="#2b2b2f"/>
+  <circle cx="24" cy="22" r="7" fill="#ff5f57"/><circle cx="48" cy="22" r="7" fill="#febc2e"/><circle cx="72" cy="22" r="7" fill="#28c840"/>
+  <text class="ui" x="98" y="29">Program.cs</text>
+  <text class="n" x="22" y="96">33</text><text class="n" x="22" y="134">34</text><text class="n" x="22" y="172">35</text>
+  <text x="66" y="96" textLength="351"><tspan class="k">var</tspan> <tspan class="v">app</tspan> = builder.<tspan class="m">Build</tspan>();</text>
+  <text x="66" y="134" textLength="432"><tspan class="v">app</tspan>.<tspan class="m">MapPost</tspan>(<tspan class="s">"/api/transfer"</tspan>, Send)</text>
+  <text class="semi" x="498" y="134">;</text>
+  <g class="warn">
+    <path d="M120 144q4-6 8 0t8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0" fill="none" stroke="#ffb020" stroke-width="3"/>
+    <rect x="22" y="196" width="596" height="82" rx="7" fill="#2d2d30" stroke="#ffb020"/>
+    <text class="ui" x="40" y="230"><tspan fill="#ffb020" font-weight="700">DSA001</tspan>  'MapPost("/api/transfer")' has no</text>
+    <text class="ui" x="40" y="260">authorization, so anyone can call it.</text>
+    <rect x="22" y="292" width="344" height="46" rx="7" fill="#094771"/><text class="ui" x="40" y="322" style="fill:#fff">Fix: add .RequireAuthorization()</text>
+  </g>
+  <g class="done">
+    <rect x="58" y="146" width="420" height="38" rx="4" fill="#4ade9f" fill-opacity=".14"/>
+    <text x="120" y="172" textLength="337">.<tspan class="m">RequireAuthorization</tspan>();</text>
+    <text class="ui" x="40" y="322" style="fill:#4ade9f">✓ Fixed before it was committed</text>
+  </g>
+</svg>

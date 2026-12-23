@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="F1 score of five prompt-injection detectors on familiar and unseen data: XGBoost 0.91 familiar, 0.62 unseen; Random forest 0.89 familiar, 0.61 unseen; DistilBERT 0.90 familiar, 0.34 unseen; Linear SVM 0.91 familiar, 0.27 unseen; Logistic reg. 0.91 familiar, 0.19 unseen">
+  <style>text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#c9d1d9;font-size:20px}.t{font-size:24px;font-weight:600;fill:#fff}</style>
+  <rect width="640" height="360" fill="#12161d"/>
+  <text class="t" x="24" y="42">Detectors miss attacks they haven't seen</text>
+  <circle cx="32" cy="72" r="7" fill="#3987e5"/><text x="48" y="79">Familiar data</text><circle cx="202" cy="72" r="7" fill="#d95926"/><text x="218" y="79">Unseen data</text><text x="616" y="79" text-anchor="end">F1 score</text>
+  <text x="24" y="129">XGBoost</text><path d="M433 122H554" stroke="#4b5563" stroke-width="2"/><circle cx="433" cy="122" r="8" fill="#d95926"/><circle cx="554" cy="122" r="8" fill="#3987e5"/><text x="418" y="129" text-anchor="end">0.62</text><text x="569" y="129">0.91</text>
+  <text x="24" y="179">Random forest</text><path d="M429 172H546" stroke="#4b5563" stroke-width="2"/><circle cx="429" cy="172" r="8" fill="#d95926"/><circle cx="546" cy="172" r="8" fill="#3987e5"/><text x="414" y="179" text-anchor="end">0.61</text><text x="561" y="179">0.89</text>
+  <text x="24" y="229">DistilBERT</text><path d="M318 222H549" stroke="#4b5563" stroke-width="2"/><circle cx="318" cy="222" r="8" fill="#d95926"/><circle cx="549" cy="222" r="8" fill="#3987e5"/><text x="302" y="229" text-anchor="end">0.34</text><text x="564" y="229">0.90</text>
+  <text x="24" y="279">Linear SVM</text><path d="M289 272H555" stroke="#4b5563" stroke-width="2"/><circle cx="289" cy="272" r="8" fill="#d95926"/><circle cx="555" cy="272" r="8" fill="#3987e5"/><text x="274" y="279" text-anchor="end">0.27</text><text x="570" y="279">0.91</text>
+  <text x="24" y="329">Logistic reg.</text><path d="M257 322H555" stroke="#4b5563" stroke-width="2"/><circle cx="257" cy="322" r="8" fill="#d95926"/><circle cx="555" cy="322" r="8" fill="#3987e5"/><text x="242" y="329" text-anchor="end">0.19</text><text x="570" y="329">0.91</text>
+</svg>
