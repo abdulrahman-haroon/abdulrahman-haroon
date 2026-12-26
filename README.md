@@ -74,10 +74,10 @@ Calls, chat and 3D rooms for friends
 </td>
 <td width="33%" valign="top">
 <br/>
-<a href="https://track.wayintech.io/"><img src="assets/wit-track.jpg" alt="WIT Track home page" width="100%"/></a>
+<a href="https://track.wayintech.io/"><img src="assets/keeptrackly.jpg" alt="KeepTrackly home page" width="100%"/></a>
 <br/><br/>
-<b><a href="https://track.wayintech.io/">WIT Track</a></b><br/>
-Budgets, savings and job search
+<b><a href="https://track.wayintech.io/">KeepTrackly</a></b><br/>
+Money, job applications and plans
 <br/><br/>
 </td>
 <td width="33%" valign="top">
