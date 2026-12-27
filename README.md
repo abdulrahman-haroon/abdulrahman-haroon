@@ -38,7 +38,7 @@ Catches ASP.NET Core security bugs as you type.<br/><sub>1 false positive in 23 
 <a href="https://github.com/abdulrahman-haroon/Jharoka"><img src="assets/jharoka.gif" alt="Jharoka showing live agents, a permission request, costs and a project graph, with demo data" width="100%"/></a>
 <br/><br/>
 <b><a href="https://github.com/abdulrahman-haroon/Jharoka">Jharoka</a></b> · <a href="https://github.com/abdulrahman-haroon/Jharoka/releases/latest">Download</a><br/>
-One calm view of all your AI coding agents.<br/><sub>Claude Code, Copilot and Codex · Rust · no telemetry</sub>
+Every AI coding agent on one screen.<br/><sub>Claude Code, Copilot and Codex · Rust · no telemetry</sub>
 <br/><br/>
 </td>
 <td width="50%" valign="top">
